@@ -4,7 +4,7 @@
   <br />
   <br />
 
-  <h3>Digital Nomad &nbsp;·&nbsp; Entrepreneur &nbsp;·&nbsp; Frontend Developer</h3>
+  <h3>Digital Nomad &nbsp;·&nbsp; Entrepreneur &nbsp;·&nbsp; Fullstack Developer</h3>
 
   <p>
     Software developer based in <strong>Mexico 🇲🇽</strong> crafting digital products that capture the imagination and elevate people's experience.
