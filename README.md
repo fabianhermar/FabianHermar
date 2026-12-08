@@ -11,8 +11,8 @@
   </p>
 
   <p>
-    <a href="mailto:ctofabian@gmail.com">
-      <img src="https://img.shields.io/badge/Email-ctofabian%40gmail.com-162C3D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <a href="mailto:hi@fabianh.me">
+      <img src="https://img.shields.io/badge/Email-hi%40fabianh.me-162C3D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
     <a href="https://www.linkedin.com/in/fabianhermar/">
       <img src="https://img.shields.io/badge/LinkedIn-fabianhermar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -33,7 +33,7 @@ I'm **Fabian Herrera**, a software developer and entrepreneur passionate about t
 - 🌱 **Currently focusing on:** Modern frontend & mobile development with `JavaScript`, `TypeScript`, `React`, `React Native`, `Next.js`, and `Astro`.
 - 💡 **Ask me about:** Product design, UI architecture, and modern web development.
 - 👯 **Collaboration:** Always open to building ambitious products and collaborating on open-source projects.
-- 📫 **Reach out:** [ctofabian@gmail.com](mailto:ctofabian@gmail.com)
+- 📫 **Reach out:** [hi@fabianh.me](mailto:hi@fabianh.me)
 - 😄 **Pronouns:** He / Him
 
 ---
